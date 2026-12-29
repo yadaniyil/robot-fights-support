@@ -1,12 +1,10 @@
-The letters in league.woff2 are made from Barlow Condensed.
+RobotFightsCondensed is made from Sofia Sans Extra Condensed by Words/tools/letters.py. The licence of the source:
 
-https://github.com/jpt/barlow
-
-Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+Copyright 2019 The Sofia Sans Project Authors (https://github.com/lettersoup/Sofia-Sans)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
-http://scripts.sil.org/OFL
+https://scripts.sil.org/OFL
 
 
 -----------------------------------------------------------
